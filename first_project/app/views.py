@@ -32,5 +32,5 @@ def time_view(request):
 
 def workdir_view(request):
     # Получаем содержимое рабочей директории
-    workdir_content = os.listdir('.')
-    return HttpResponse(f"Содержимое рабочей директории: {workdir_content}")
+    workdir_content = "<br>".join(os.listdir('.'))
+    return HttpResponse(f"Список файлов в рабочей директории:<br> {workdir_content}")
